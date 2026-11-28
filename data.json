@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 02:48:17 IST",
+  "updated_at": "2026-11-29 02:52:24 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -12,11 +12,23 @@
     "pending_queue": 26
   },
   "meta": {
+    "updated_at": "2026-11-29 02:51 IST",
     "instagram_handle": "@retrotoreelhq",
     "facebook_page": "Retro To Reel",
-    "scheduled_reels": 5,
-    "api_connected": false,
-    "note": "Meta Graph API token not configured yet — view live Meta insights in Meta Business Suite.",
+    "ig_followers": 0,
+    "ig_views": 245,
+    "ig_likes": 8,
+    "ig_comments": 0,
+    "ig_published": 1,
+    "ig_scheduled": 4,
+    "fb_followers": 0,
+    "fb_views": 122,
+    "fb_likes": 0,
+    "fb_comments": 0,
+    "fb_published": 1,
+    "fb_scheduled": 4,
+    "scheduled_reels": 4,
+    "note": "Synced from Meta Business Suite (29 Nov 02:51 IST)",
     "planner_url": "https://business.facebook.com/latest/content_calendar/?asset_id=1387735481100719",
     "insights_url": "https://business.facebook.com/latest/insights/?asset_id=1387735481100719"
   },
