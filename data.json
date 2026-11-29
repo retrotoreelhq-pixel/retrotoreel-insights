@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-29 20:48:16 IST",
+  "updated_at": "2026-11-29 21:48:24 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 1,
-    "views": 698,
-    "likes": 5,
-    "comments": 4,
+    "views": 713,
+    "likes": 6,
+    "comments": 5,
     "live_videos": 3,
     "scheduled_videos": 13,
-    "pending_queue": 20
+    "pending_queue": 25
   },
   "meta": {
     "updated_at": "2026-11-29 18:59 IST",
@@ -39,8 +39,8 @@
       "url": "https://youtu.be/MZttMQmMmQA",
       "privacy": "public",
       "publish_at": null,
-      "views": 403,
-      "likes": 3,
+      "views": 409,
+      "likes": 4,
       "comments": 2
     },
     {
@@ -59,9 +59,9 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 195,
+      "views": 204,
       "likes": 1,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "uhdbJz2M0KA",
@@ -196,6 +196,14 @@
   ],
   "recent_comments": [
     {
+      "id": "UgzBBE9w2inJ2m8ZsPZ4AaABAg",
+      "video_id": "Id6TDcPVUsc",
+      "author": "@MinecraftStyleGaming",
+      "text": "Good",
+      "published_at": "2026-11-29T15:34:58Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgzgGB_VJS9wjGGES8V4AaABAg",
       "video_id": "wR7gcd2YjOs",
       "author": "@MinecraftStyleGaming",
@@ -212,5 +220,11 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgzBBE9w2inJ2m8ZsPZ4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Shukriya MinecraftStyleGaming! ❤️ Roz 7:30 PM IST naye lyric Shorts aate hain — stay tuned! 🎶✨"
+    }
+  ]
 }
