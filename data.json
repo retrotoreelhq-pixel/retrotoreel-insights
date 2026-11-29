@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29 19:48:24 IST",
+  "updated_at": "2026-11-29 20:48:16 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 1,
-    "views": 687,
-    "likes": 4,
-    "comments": 2,
+    "views": 698,
+    "likes": 5,
+    "comments": 4,
     "live_videos": 3,
     "scheduled_videos": 13,
     "pending_queue": 20
@@ -39,9 +39,9 @@
       "url": "https://youtu.be/MZttMQmMmQA",
       "privacy": "public",
       "publish_at": null,
-      "views": 401,
+      "views": 403,
       "likes": 3,
-      "comments": 1
+      "comments": 2
     },
     {
       "video_id": "wR7gcd2YjOs",
@@ -49,9 +49,9 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 99,
+      "views": 100,
       "likes": 1,
-      "comments": 1
+      "comments": 2
     },
     {
       "video_id": "Id6TDcPVUsc",
@@ -59,8 +59,8 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 187,
-      "likes": 0,
+      "views": 195,
+      "likes": 1,
       "comments": 0
     },
     {
@@ -201,7 +201,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Old is gold",
       "published_at": "2026-11-29T13:41:30Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgxI6k_yncO5gtn7cDh4AaABAg",
@@ -209,19 +209,8 @@
       "author": "@MinecraftStyleGaming",
       "text": "Yo yo honey Singh cassa song",
       "published_at": "2026-11-29T13:41:12Z",
-      "reply_count": 0
+      "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "UgzgGB_VJS9wjGGES8V4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Comment mein apna favourite song zaroor batana! ✨"
-    },
-    {
-      "comment_id": "UgxI6k_yncO5gtn7cDh4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thank you MinecraftStyleGaming! 🙏 Yeh song request note kar li hai — jaldi drop aayega! 🎧✨"
-    }
-  ]
+  "new_auto_replies": []
 }
