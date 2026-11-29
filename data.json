@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29 22:06:49 IST",
+  "updated_at": "2026-11-29 23:05:52 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 1,
-    "views": 716,
+    "views": 714,
     "likes": 6,
-    "comments": 6,
+    "comments": 4,
     "live_videos": 3,
     "scheduled_videos": 13,
     "pending_queue": 25
@@ -49,7 +49,7 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 99,
+      "views": 110,
       "likes": 1,
       "comments": 2
     },
@@ -59,9 +59,9 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 208,
+      "views": 195,
       "likes": 1,
-      "comments": 2
+      "comments": 0
     },
     {
       "video_id": "uhdbJz2M0KA",
