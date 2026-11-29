@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-29 18:59:30 IST",
+  "updated_at": "2026-11-29 19:48:24 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
-    "subscribers": 0,
-    "views": 484,
-    "likes": 2,
-    "comments": 0,
-    "live_videos": 2,
-    "scheduled_videos": 14,
+    "subscribers": 1,
+    "views": 687,
+    "likes": 4,
+    "comments": 2,
+    "live_videos": 3,
+    "scheduled_videos": 13,
     "pending_queue": 20
   },
   "meta": {
@@ -39,9 +39,9 @@
       "url": "https://youtu.be/MZttMQmMmQA",
       "privacy": "public",
       "publish_at": null,
-      "views": 389,
-      "likes": 2,
-      "comments": 0
+      "views": 401,
+      "likes": 3,
+      "comments": 1
     },
     {
       "video_id": "wR7gcd2YjOs",
@@ -49,17 +49,17 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 95,
-      "likes": 0,
-      "comments": 0
+      "views": 99,
+      "likes": 1,
+      "comments": 1
     },
     {
       "video_id": "Id6TDcPVUsc",
       "title": "Tauba Tauba - Karan Aujla (Lyrics) 🔥 | Party Anthem #shorts",
       "url": "https://youtu.be/Id6TDcPVUsc",
-      "privacy": "private",
-      "publish_at": "2026-11-29T14:00:00Z",
-      "views": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 187,
       "likes": 0,
       "comments": 0
     },
@@ -194,6 +194,34 @@
       "comments": 0
     }
   ],
-  "recent_comments": [],
-  "new_auto_replies": []
+  "recent_comments": [
+    {
+      "id": "UgzgGB_VJS9wjGGES8V4AaABAg",
+      "video_id": "wR7gcd2YjOs",
+      "author": "@MinecraftStyleGaming",
+      "text": "Old is gold",
+      "published_at": "2026-11-29T13:41:30Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxI6k_yncO5gtn7cDh4AaABAg",
+      "video_id": "MZttMQmMmQA",
+      "author": "@MinecraftStyleGaming",
+      "text": "Yo yo honey Singh cassa song",
+      "published_at": "2026-11-29T13:41:12Z",
+      "reply_count": 0
+    }
+  ],
+  "new_auto_replies": [
+    {
+      "comment_id": "UgzgGB_VJS9wjGGES8V4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Comment mein apna favourite song zaroor batana! ✨"
+    },
+    {
+      "comment_id": "UgxI6k_yncO5gtn7cDh4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thank you MinecraftStyleGaming! 🙏 Yeh song request note kar li hai — jaldi drop aayega! 🎧✨"
+    }
+  ]
 }
