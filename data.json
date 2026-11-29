@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29 21:48:24 IST",
+  "updated_at": "2026-11-29 21:52:34 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 1,
     "views": 713,
     "likes": 6,
-    "comments": 5,
+    "comments": 6,
     "live_videos": 3,
     "scheduled_videos": 13,
     "pending_queue": 25
@@ -61,7 +61,7 @@
       "publish_at": null,
       "views": 204,
       "likes": 1,
-      "comments": 1
+      "comments": 2
     },
     {
       "video_id": "uhdbJz2M0KA",
@@ -201,7 +201,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Good",
       "published_at": "2026-11-29T15:34:58Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzgGB_VJS9wjGGES8V4AaABAg",
@@ -220,11 +220,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "UgzBBE9w2inJ2m8ZsPZ4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Shukriya MinecraftStyleGaming! ❤️ Roz 7:30 PM IST naye lyric Shorts aate hain — stay tuned! 🎶✨"
-    }
-  ]
+  "new_auto_replies": []
 }
