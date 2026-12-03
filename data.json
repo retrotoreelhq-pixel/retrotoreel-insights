@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03 18:41:45 IST",
+  "updated_at": "2026-12-03 20:45:17 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 7,
-    "views": 7175,
-    "likes": 92,
+    "views": 7834,
+    "likes": 102,
     "comments": 8,
-    "live_videos": 9,
-    "scheduled_videos": 11,
+    "live_videos": 10,
+    "scheduled_videos": 10,
     "pending_queue": 21
   },
   "meta": {
@@ -49,7 +49,7 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 182,
+      "views": 188,
       "likes": 1,
       "comments": 2
     },
@@ -59,7 +59,7 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 363,
+      "views": 369,
       "likes": 1,
       "comments": 2
     },
@@ -89,7 +89,7 @@
       "url": "https://youtu.be/-t6v_271XIw",
       "privacy": "public",
       "publish_at": null,
-      "views": 296,
+      "views": 301,
       "likes": 2,
       "comments": 0
     },
@@ -104,13 +104,23 @@
       "comments": 0
     },
     {
+      "video_id": "I3dNICTahNk",
+      "title": "Kun Faya Kun - AR Rahman (Lyrics) 🕌 | Pure Sufi Peace #shorts",
+      "url": "https://youtu.be/I3dNICTahNk",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 158,
+      "likes": 6,
+      "comments": 0
+    },
+    {
       "video_id": "ExQ4QFnNSUc",
       "title": "Casa Tupka Tequila - Yo Yo Honey Singh (Filmy Red Edit) 🔥 #shorts",
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2401,
-      "likes": 48,
+      "views": 2436,
+      "likes": 51,
       "comments": 2
     },
     {
@@ -119,18 +129,8 @@
       "url": "https://youtu.be/7KJnd7pwfaE",
       "privacy": "public",
       "publish_at": null,
-      "views": 1010,
-      "likes": 21,
-      "comments": 0
-    },
-    {
-      "video_id": "I3dNICTahNk",
-      "title": "Kun Faya Kun - AR Rahman (Lyrics) 🕌 | Pure Sufi Peace #shorts",
-      "url": "https://youtu.be/I3dNICTahNk",
-      "privacy": "private",
-      "publish_at": "2026-12-03T14:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "views": 1459,
+      "likes": 22,
       "comments": 0
     },
     {
