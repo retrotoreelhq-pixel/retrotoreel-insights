@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30 19:54:33 IST",
+  "updated_at": "2026-12-03 18:41:45 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
-    "subscribers": 2,
-    "views": 1295,
-    "likes": 10,
-    "comments": 6,
-    "live_videos": 5,
-    "scheduled_videos": 15,
+    "subscribers": 7,
+    "views": 7175,
+    "likes": 92,
+    "comments": 8,
+    "live_videos": 9,
+    "scheduled_videos": 11,
     "pending_queue": 21
   },
   "meta": {
-    "updated_at": "2026-11-30 19:54 IST",
+    "updated_at": "2026-11-30 12:40 IST",
     "instagram_handle": "@retrotoreelhq",
     "facebook_page": "Retro To Reel",
-    "fb_followers": 2,
-    "fb_views": 563,
-    "fb_likes": 4,
+    "fb_followers": 1,
+    "fb_views": 434,
+    "fb_likes": 1,
     "fb_comments": 0,
-    "fb_published": 5,
+    "fb_published": 4,
     "fb_scheduled": 3,
     "ig_followers": 0,
     "ig_views": 347,
@@ -28,7 +28,7 @@
     "ig_published": 2,
     "ig_scheduled": 3,
     "scheduled_reels": 3,
-    "note": "FB live via Graph API; IG synced from Meta Business Suite",
+    "note": "Meta token needs refresh (HTTP Error 400: Bad Request); YouTube & Dashboard unaffected",
     "planner_url": "https://business.facebook.com/latest/content_calendar/?asset_id=1387735481100719",
     "insights_url": "https://business.facebook.com/latest/insights/?asset_id=1387735481100719"
   },
@@ -39,7 +39,7 @@
       "url": "https://youtu.be/MZttMQmMmQA",
       "privacy": "public",
       "publish_at": null,
-      "views": 430,
+      "views": 443,
       "likes": 4,
       "comments": 2
     },
@@ -49,7 +49,7 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 140,
+      "views": 182,
       "likes": 1,
       "comments": 2
     },
@@ -59,7 +59,7 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 307,
+      "views": 363,
       "likes": 1,
       "comments": 2
     },
@@ -69,7 +69,7 @@
       "url": "https://youtu.be/uhdbJz2M0KA",
       "privacy": "public",
       "publish_at": null,
-      "views": 211,
+      "views": 487,
       "likes": 3,
       "comments": 0
     },
@@ -79,48 +79,48 @@
       "url": "https://youtu.be/vJIgyE1SCVk",
       "privacy": "public",
       "publish_at": null,
-      "views": 207,
-      "likes": 1,
-      "comments": 0
-    },
-    {
-      "video_id": "ExQ4QFnNSUc",
-      "title": "Casa Tupka Tequila - Yo Yo Honey Singh (Filmy Red Edit) 🔥 #shorts",
-      "url": "https://youtu.be/ExQ4QFnNSUc",
-      "privacy": "private",
-      "publish_at": "2026-12-01T07:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "views": 858,
+      "likes": 2,
       "comments": 0
     },
     {
       "video_id": "-t6v_271XIw",
       "title": "Chaiyya Chaiyya - Sukhwinder Singh (Lyrics) 🚂 | 90s Banger #shorts",
       "url": "https://youtu.be/-t6v_271XIw",
-      "privacy": "private",
-      "publish_at": "2026-12-01T14:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 296,
+      "likes": 2,
       "comments": 0
     },
     {
       "video_id": "GJLJY7R-7Qs",
       "title": "Husn - Anuv Jain (Lyrics) 🌙 | Soulful Indie Vibe #shorts",
       "url": "https://youtu.be/GJLJY7R-7Qs",
-      "privacy": "private",
-      "publish_at": "2026-12-02T14:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 1135,
+      "likes": 10,
       "comments": 0
+    },
+    {
+      "video_id": "ExQ4QFnNSUc",
+      "title": "Casa Tupka Tequila - Yo Yo Honey Singh (Filmy Red Edit) 🔥 #shorts",
+      "url": "https://youtu.be/ExQ4QFnNSUc",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 2401,
+      "likes": 48,
+      "comments": 2
     },
     {
       "video_id": "7KJnd7pwfaE",
       "title": "Casa Tupka Tequila - Yo Yo Honey Singh (Brutalist Lyric Edit) ⚡ #shorts",
       "url": "https://youtu.be/7KJnd7pwfaE",
-      "privacy": "private",
-      "publish_at": "2026-12-03T07:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 1010,
+      "likes": 21,
       "comments": 0
     },
     {
@@ -235,6 +235,14 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgxR1GQwAzuaiyXlBbN4AaABAg",
+      "video_id": "ExQ4QFnNSUc",
+      "author": "@MinecraftStyleGaming",
+      "text": "Yo yo honey singh ❤",
+      "published_at": "2026-12-01T13:04:21Z",
+      "reply_count": 1
+    },
     {
       "id": "UgzBBE9w2inJ2m8ZsPZ4AaABAg",
       "video_id": "Id6TDcPVUsc",
