@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04 18:33:50 IST",
+  "updated_at": "2026-12-04 20:26:31 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
-    "subscribers": 8,
-    "views": 8798,
-    "likes": 100,
-    "comments": 8,
-    "live_videos": 10,
-    "scheduled_videos": 10,
+    "subscribers": 9,
+    "views": 9255,
+    "likes": 106,
+    "comments": 10,
+    "live_videos": 11,
+    "scheduled_videos": 9,
     "pending_queue": 21
   },
   "meta": {
@@ -80,8 +80,8 @@
       "privacy": "public",
       "publish_at": null,
       "views": 869,
-      "likes": 2,
-      "comments": 0
+      "likes": 3,
+      "comments": 1
     },
     {
       "video_id": "-t6v_271XIw",
@@ -99,7 +99,7 @@
       "url": "https://youtu.be/GJLJY7R-7Qs",
       "privacy": "public",
       "publish_at": null,
-      "views": 1219,
+      "views": 1233,
       "likes": 10,
       "comments": 0
     },
@@ -109,8 +109,18 @@
       "url": "https://youtu.be/I3dNICTahNk",
       "privacy": "public",
       "publish_at": null,
-      "views": 340,
+      "views": 346,
       "likes": 5,
+      "comments": 0
+    },
+    {
+      "video_id": "GICEehE06Uk",
+      "title": "Excuses - AP Dhillon (Lyrics) 🎧 | Kehndi Hundi Si #shorts",
+      "url": "https://youtu.be/GICEehE06Uk",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 428,
+      "likes": 4,
       "comments": 0
     },
     {
@@ -119,9 +129,9 @@
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2574,
-      "likes": 52,
-      "comments": 2
+      "views": 2583,
+      "likes": 53,
+      "comments": 3
     },
     {
       "video_id": "7KJnd7pwfaE",
@@ -131,16 +141,6 @@
       "publish_at": null,
       "views": 1990,
       "likes": 20,
-      "comments": 0
-    },
-    {
-      "video_id": "GICEehE06Uk",
-      "title": "Excuses - AP Dhillon (Lyrics) 🎧 | Kehndi Hundi Si #shorts",
-      "url": "https://youtu.be/GICEehE06Uk",
-      "privacy": "private",
-      "publish_at": "2026-12-04T14:00:00Z",
-      "views": 0,
-      "likes": 0,
       "comments": 0
     },
     {
@@ -236,6 +236,22 @@
   ],
   "recent_comments": [
     {
+      "id": "UgzAPAMTAdMZB5e9OQZ4AaABAg",
+      "video_id": "vJIgyE1SCVk",
+      "author": "@SandeepOjha-n9c",
+      "text": "good song for kids",
+      "published_at": "2026-12-04T14:35:01Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxFy2x9uh2-gBb9ieB4AaABAg",
+      "video_id": "ExQ4QFnNSUc",
+      "author": "@SandeepOjha-n9c",
+      "text": "yooooooooooooooooooooooooooooooooo",
+      "published_at": "2026-12-04T14:34:36Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgxR1GQwAzuaiyXlBbN4AaABAg",
       "video_id": "ExQ4QFnNSUc",
       "author": "@MinecraftStyleGaming",
@@ -268,5 +284,16 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgzAPAMTAdMZB5e9OQZ4AaABAg",
+      "author": "@SandeepOjha-n9c",
+      "reply": "Thank you SandeepOjha-n9c! 🙏 Yeh song request note kar li hai — jaldi drop aayega! 🎧✨"
+    },
+    {
+      "comment_id": "UgxFy2x9uh2-gBb9ieB4AaABAg",
+      "author": "@SandeepOjha-n9c",
+      "reply": "Thanks for watching SandeepOjha-n9c! 🎧 Comment mein apna favourite song zaroor batana! ✨"
+    }
+  ]
 }
