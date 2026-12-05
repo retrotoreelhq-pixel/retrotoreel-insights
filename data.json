@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05 12:24:53 IST",
+  "updated_at": "2026-12-05 13:42:22 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 9,
-    "views": 9995,
-    "likes": 108,
+    "views": 10279,
+    "likes": 110,
     "comments": 12,
-    "live_videos": 11,
-    "scheduled_videos": 9,
+    "live_videos": 12,
+    "scheduled_videos": 8,
     "pending_queue": 21
   },
   "meta": {
@@ -119,7 +119,7 @@
       "url": "https://youtu.be/GICEehE06Uk",
       "privacy": "public",
       "publish_at": null,
-      "views": 957,
+      "views": 950,
       "likes": 5,
       "comments": 0
     },
@@ -129,8 +129,8 @@
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2675,
-      "likes": 54,
+      "views": 2668,
+      "likes": 55,
       "comments": 4
     },
     {
@@ -139,7 +139,7 @@
       "url": "https://youtu.be/7KJnd7pwfaE",
       "privacy": "public",
       "publish_at": null,
-      "views": 2010,
+      "views": 2023,
       "likes": 20,
       "comments": 0
     },
@@ -147,10 +147,10 @@
       "video_id": "7QSuT1Nt1e8",
       "title": "Casa Tupka Tequila - Yo Yo Honey Singh (3D Chrome Edit) 💸 #shorts",
       "url": "https://youtu.be/7QSuT1Nt1e8",
-      "privacy": "private",
-      "publish_at": "2026-12-05T07:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 285,
+      "likes": 1,
       "comments": 0
     },
     {
