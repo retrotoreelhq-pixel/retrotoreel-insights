@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06 19:25:30 IST",
+  "updated_at": "2026-12-06 20:10:03 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
-    "subscribers": 8,
-    "views": 10846,
+    "subscribers": 9,
+    "views": 10905,
     "likes": 112,
     "comments": 14,
-    "live_videos": 13,
+    "live_videos": 14,
     "scheduled_videos": 13,
     "pending_queue": 15
   },
@@ -99,7 +99,7 @@
       "url": "https://youtu.be/GJLJY7R-7Qs",
       "privacy": "public",
       "publish_at": null,
-      "views": 1240,
+      "views": 1241,
       "likes": 10,
       "comments": 0
     },
@@ -109,7 +109,7 @@
       "url": "https://youtu.be/I3dNICTahNk",
       "privacy": "public",
       "publish_at": null,
-      "views": 453,
+      "views": 454,
       "likes": 5,
       "comments": 0
     },
@@ -119,7 +119,7 @@
       "url": "https://youtu.be/GICEehE06Uk",
       "privacy": "public",
       "publish_at": null,
-      "views": 1039,
+      "views": 1095,
       "likes": 6,
       "comments": 0
     },
@@ -129,7 +129,7 @@
       "url": "https://youtu.be/jOLcYBRipUg",
       "privacy": "public",
       "publish_at": null,
-      "views": 212,
+      "views": 216,
       "likes": 1,
       "comments": 0
     },
@@ -159,7 +159,7 @@
       "url": "https://youtu.be/7QSuT1Nt1e8",
       "privacy": "public",
       "publish_at": null,
-      "views": 449,
+      "views": 446,
       "likes": 2,
       "comments": 2
     },
@@ -295,6 +295,14 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgzqXJ0-kjDLX94IJ754AaABAg",
+      "video_id": "mOlqU_dLoiQ",
+      "author": "@MinecraftStyleGaming",
+      "text": "😂😂😂😂😂",
+      "published_at": "2026-12-06T14:28:51Z",
+      "reply_count": 1
+    },
     {
       "id": "UgwqSEjqgEvv12rbSHF4AaABAg",
       "video_id": "7QSuT1Nt1e8",
