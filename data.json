@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06 16:42:02 IST",
+  "updated_at": "2026-12-06 17:11:20 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 8,
-    "views": 10850,
+    "views": 10869,
     "likes": 112,
     "comments": 14,
     "live_videos": 13,
@@ -99,7 +99,7 @@
       "url": "https://youtu.be/GJLJY7R-7Qs",
       "privacy": "public",
       "publish_at": null,
-      "views": 1239,
+      "views": 1240,
       "likes": 10,
       "comments": 0
     },
@@ -119,7 +119,7 @@
       "url": "https://youtu.be/GICEehE06Uk",
       "privacy": "public",
       "publish_at": null,
-      "views": 1050,
+      "views": 1066,
       "likes": 6,
       "comments": 0
     },
@@ -129,7 +129,7 @@
       "url": "https://youtu.be/jOLcYBRipUg",
       "privacy": "public",
       "publish_at": null,
-      "views": 209,
+      "views": 212,
       "likes": 1,
       "comments": 0
     },
@@ -139,7 +139,7 @@
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2705,
+      "views": 2704,
       "likes": 54,
       "comments": 4
     },
@@ -162,16 +162,6 @@
       "views": 446,
       "likes": 2,
       "comments": 2
-    },
-    {
-      "video_id": "mYmMHgNBjBI",
-      "title": "Starboy - The Weeknd (Lyrics) ⚡ | Night Drive Vibe #shorts",
-      "url": "https://youtu.be/mYmMHgNBjBI",
-      "privacy": "private",
-      "publish_at": "2026-12-06T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
     },
     {
       "video_id": "88tLXZHirBc",
@@ -289,6 +279,16 @@
       "url": "https://youtu.be/aa0TiiMyHbw",
       "privacy": "private",
       "publish_at": "2026-12-16T14:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "video_id": "mYmMHgNBjBI",
+      "title": "Starboy - The Weeknd (Lyrics) ⚡ | Night Drive Vibe #shorts",
+      "url": "https://youtu.be/mYmMHgNBjBI",
+      "privacy": "private",
+      "publish_at": "2026-12-17T14:00:00Z",
       "views": 0,
       "likes": 0,
       "comments": 0
