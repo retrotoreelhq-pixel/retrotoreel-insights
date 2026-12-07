@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07 10:41:05 IST",
+  "updated_at": "2026-12-07 12:45:11 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 9,
-    "views": 10936,
+    "views": 10980,
     "likes": 111,
     "comments": 14,
-    "live_videos": 14,
-    "scheduled_videos": 13,
+    "live_videos": 15,
+    "scheduled_videos": 12,
     "pending_queue": 15
   },
   "meta": {
@@ -159,7 +159,7 @@
       "url": "https://youtu.be/7QSuT1Nt1e8",
       "privacy": "public",
       "publish_at": null,
-      "views": 463,
+      "views": 465,
       "likes": 2,
       "comments": 2
     },
@@ -167,9 +167,9 @@
       "video_id": "88tLXZHirBc",
       "title": "Casa Tupka Tequila - Yo Yo Honey Singh (Graffiti Hyper Edit) 🎨 #shorts",
       "url": "https://youtu.be/88tLXZHirBc",
-      "privacy": "private",
-      "publish_at": "2026-12-07T07:00:00Z",
-      "views": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 42,
       "likes": 0,
       "comments": 0
     },
