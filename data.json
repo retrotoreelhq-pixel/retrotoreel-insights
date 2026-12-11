@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-07 12:45:11 IST",
+  "updated_at": "2026-12-12 00:30:30 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
-    "subscribers": 9,
-    "views": 10980,
-    "likes": 111,
-    "comments": 14,
-    "live_videos": 15,
-    "scheduled_videos": 12,
-    "pending_queue": 15
+    "subscribers": 14,
+    "views": 20351,
+    "likes": 140,
+    "comments": 20,
+    "live_videos": 25,
+    "scheduled_videos": 1,
+    "pending_queue": 10
   },
   "meta": {
     "updated_at": "2026-11-30 12:40 IST",
@@ -49,7 +49,7 @@
       "url": "https://youtu.be/wR7gcd2YjOs",
       "privacy": "public",
       "publish_at": null,
-      "views": 192,
+      "views": 193,
       "likes": 1,
       "comments": 2
     },
@@ -59,7 +59,7 @@
       "url": "https://youtu.be/Id6TDcPVUsc",
       "privacy": "public",
       "publish_at": null,
-      "views": 376,
+      "views": 381,
       "likes": 1,
       "comments": 2
     },
@@ -69,7 +69,7 @@
       "url": "https://youtu.be/uhdbJz2M0KA",
       "privacy": "public",
       "publish_at": null,
-      "views": 503,
+      "views": 504,
       "likes": 3,
       "comments": 0
     },
@@ -79,7 +79,7 @@
       "url": "https://youtu.be/vJIgyE1SCVk",
       "privacy": "public",
       "publish_at": null,
-      "views": 872,
+      "views": 874,
       "likes": 3,
       "comments": 2
     },
@@ -89,7 +89,7 @@
       "url": "https://youtu.be/-t6v_271XIw",
       "privacy": "public",
       "publish_at": null,
-      "views": 305,
+      "views": 310,
       "likes": 2,
       "comments": 0
     },
@@ -99,9 +99,9 @@
       "url": "https://youtu.be/GJLJY7R-7Qs",
       "privacy": "public",
       "publish_at": null,
-      "views": 1242,
-      "likes": 10,
-      "comments": 0
+      "views": 1255,
+      "likes": 11,
+      "comments": 1
     },
     {
       "video_id": "I3dNICTahNk",
@@ -109,8 +109,8 @@
       "url": "https://youtu.be/I3dNICTahNk",
       "privacy": "public",
       "publish_at": null,
-      "views": 454,
-      "likes": 5,
+      "views": 461,
+      "likes": 6,
       "comments": 0
     },
     {
@@ -119,9 +119,9 @@
       "url": "https://youtu.be/GICEehE06Uk",
       "privacy": "public",
       "publish_at": null,
-      "views": 1100,
+      "views": 1113,
       "likes": 6,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "jOLcYBRipUg",
@@ -129,7 +129,57 @@
       "url": "https://youtu.be/jOLcYBRipUg",
       "privacy": "public",
       "publish_at": null,
-      "views": 221,
+      "views": 227,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "video_id": "f99GMnm4vRc",
+      "title": "Pehla Nasha - Udit Narayan (Lyrics) 💘 | 90s First Love #shorts",
+      "url": "https://youtu.be/f99GMnm4vRc",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 278,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "video_id": "p2Q67O7VMoU",
+      "title": "Aaj Ki Raat - Stree 2 (Lyrics) 🔥 | Trending Dance Hit #shorts",
+      "url": "https://youtu.be/p2Q67O7VMoU",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 713,
+      "likes": 5,
+      "comments": 0
+    },
+    {
+      "video_id": "sxtf1S71pDw",
+      "title": "Gulabi Aankhen - Mohammed Rafi (Lyrics) 🌹 | Retro Gold #shorts",
+      "url": "https://youtu.be/sxtf1S71pDw",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 303,
+      "likes": 3,
+      "comments": 0
+    },
+    {
+      "video_id": "uTueCTrDXwI",
+      "title": "Softly - Karan Aujla (Lyrics) 💫 | Smooth Punjabi Vibe #shorts",
+      "url": "https://youtu.be/uTueCTrDXwI",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 431,
+      "likes": 4,
+      "comments": 1
+    },
+    {
+      "video_id": "DI7EO_PYnP4",
+      "title": "Kajra Re - Alisha Chinai (Lyrics) 💃 | Iconic Bollywood #shorts",
+      "url": "https://youtu.be/DI7EO_PYnP4",
+      "privacy": "public",
+      "publish_at": null,
+      "views": 195,
       "likes": 1,
       "comments": 0
     },
@@ -139,9 +189,9 @@
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2708,
-      "likes": 53,
-      "comments": 4
+      "views": 2720,
+      "likes": 54,
+      "comments": 5
     },
     {
       "video_id": "7KJnd7pwfaE",
@@ -149,9 +199,9 @@
       "url": "https://youtu.be/7KJnd7pwfaE",
       "privacy": "public",
       "publish_at": null,
-      "views": 2052,
+      "views": 2062,
       "likes": 20,
-      "comments": 0
+      "comments": 2
     },
     {
       "video_id": "7QSuT1Nt1e8",
@@ -159,7 +209,7 @@
       "url": "https://youtu.be/7QSuT1Nt1e8",
       "privacy": "public",
       "publish_at": null,
-      "views": 465,
+      "views": 476,
       "likes": 2,
       "comments": 2
     },
@@ -169,118 +219,8 @@
       "url": "https://youtu.be/88tLXZHirBc",
       "privacy": "public",
       "publish_at": null,
-      "views": 42,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "f99GMnm4vRc",
-      "title": "Pehla Nasha - Udit Narayan (Lyrics) 💘 | 90s First Love #shorts",
-      "url": "https://youtu.be/f99GMnm4vRc",
-      "privacy": "private",
-      "publish_at": "2026-12-07T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "p2Q67O7VMoU",
-      "title": "Aaj Ki Raat - Stree 2 (Lyrics) 🔥 | Trending Dance Hit #shorts",
-      "url": "https://youtu.be/p2Q67O7VMoU",
-      "privacy": "private",
-      "publish_at": "2026-12-08T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "lXHhYtIOKQ0",
-      "title": "Casa Tupka Tequila - Yo Yo Honey Singh (3D Synth Edit) 🍸 #shorts",
-      "url": "https://youtu.be/lXHhYtIOKQ0",
-      "privacy": "private",
-      "publish_at": "2026-12-09T07:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "sxtf1S71pDw",
-      "title": "Gulabi Aankhen - Mohammed Rafi (Lyrics) 🌹 | Retro Gold #shorts",
-      "url": "https://youtu.be/sxtf1S71pDw",
-      "privacy": "private",
-      "publish_at": "2026-12-09T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "uTueCTrDXwI",
-      "title": "Softly - Karan Aujla (Lyrics) 💫 | Smooth Punjabi Vibe #shorts",
-      "url": "https://youtu.be/uTueCTrDXwI",
-      "privacy": "private",
-      "publish_at": "2026-12-10T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "DI7EO_PYnP4",
-      "title": "Kajra Re - Alisha Chinai (Lyrics) 💃 | Iconic Bollywood #shorts",
-      "url": "https://youtu.be/DI7EO_PYnP4",
-      "privacy": "private",
-      "publish_at": "2026-12-11T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "lEWKDsQYVuY",
-      "title": "Kesariya - Arijit Singh (Lyrics) 🧡 | Brahmastra Love #shorts",
-      "url": "https://youtu.be/lEWKDsQYVuY",
-      "privacy": "private",
-      "publish_at": "2026-12-12T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "LQU4HhGHCLI",
-      "title": "Badtameez Dil - Benny Dayal (Lyrics) 🎉 | Ultimate Party #shorts",
-      "url": "https://youtu.be/LQU4HhGHCLI",
-      "privacy": "private",
-      "publish_at": "2026-12-13T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "MO8v6xsfmfg",
-      "title": "Brown Munde - AP Dhillon (Lyrics) 👑 | Punjabi Anthem #shorts",
-      "url": "https://youtu.be/MO8v6xsfmfg",
-      "privacy": "private",
-      "publish_at": "2026-12-14T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "wHuz1oIab5s",
-      "title": "Senorita - ZNMD (Lyrics) 🎸 | Road Trip Vibes #shorts",
-      "url": "https://youtu.be/wHuz1oIab5s",
-      "privacy": "private",
-      "publish_at": "2026-12-15T14:00:00Z",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "video_id": "aa0TiiMyHbw",
-      "title": "Apna Bana Le - Arijit Singh (Lyrics) 🌧️ | Bhediya Feels #shorts",
-      "url": "https://youtu.be/aa0TiiMyHbw",
-      "privacy": "private",
-      "publish_at": "2026-12-16T14:00:00Z",
-      "views": 0,
-      "likes": 0,
+      "views": 731,
+      "likes": 10,
       "comments": 0
     },
     {
@@ -295,6 +235,86 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgzXaXdhg_rtRlo8lbl4AaABAg",
+      "video_id": "uTueCTrDXwI",
+      "author": "@create_ff_with_emotions",
+      "text": "What is this nonsense 😂😂",
+      "published_at": "2026-12-10T14:21:54Z",
+      "reply_count": 0
+    },
+    {
+      "id": "Ugzkwmjoa594-EXZovJ4AaABAg",
+      "video_id": "UoJgo12iANg",
+      "author": "@MinecraftStyleGaming",
+      "text": "Casa casa casa",
+      "published_at": "2026-12-09T15:33:12Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxE55ut559WuqKmA_J4AaABAg",
+      "video_id": "qpUZzg19eX8",
+      "author": "@MinecraftStyleGaming",
+      "text": "Thar de do❤",
+      "published_at": "2026-12-09T15:30:06Z",
+      "reply_count": 0
+    },
+    {
+      "id": "Ugx4rrrj1Jf1MNHM7gd4AaABAg",
+      "video_id": "ItfpmqwFnK0",
+      "author": "@MinecraftStyleGaming",
+      "text": "😂😂😂😂",
+      "published_at": "2026-12-09T15:29:41Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgzCKsTxZCd65eNvkAN4AaABAg",
+      "video_id": "7KJnd7pwfaE",
+      "author": "@MinecraftStyleGaming",
+      "text": "Dhoom song",
+      "published_at": "2026-12-09T15:29:22Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxFJCMs-KZdHeILymF4AaABAg",
+      "video_id": "mOlqU_dLoiQ",
+      "author": "@retrotoreelhq",
+      "text": "😂 Kaisa laga ye remix? Subscribe dabao aur batao next kis viral audio pe banayein! 🔥👇",
+      "published_at": "2026-12-07T10:33:14Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxSjeRrgfqIvZgLv7d4AaABAg",
+      "video_id": "GICEehE06Uk",
+      "author": "@retrotoreelhq",
+      "text": "AP Dhillon fans ❤️ Subscribe karke batao next kaunsa track chahiye? 🎧🔥",
+      "published_at": "2026-12-07T10:33:13Z",
+      "reply_count": 0
+    },
+    {
+      "id": "Ugy_5W_6g4Tk_9FI6pR4AaABAg",
+      "video_id": "GJLJY7R-7Qs",
+      "author": "@retrotoreelhq",
+      "text": "Late night vibe pasand aayi? Subscribe @retrotoreelhq aur apna favourite indie song comment karo 🌙✨",
+      "published_at": "2026-12-07T10:33:12Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxQ2Hw7d4LN9J3BXWR4AaABAg",
+      "video_id": "7KJnd7pwfaE",
+      "author": "@retrotoreelhq",
+      "text": "Agar ye lyric edit pasand aaya to Subscribe kar lo ❤️ Next kaunsa song banayein? Comment below 👇⚡",
+      "published_at": "2026-12-07T10:33:11Z",
+      "reply_count": 0
+    },
+    {
+      "id": "Ugx3XXOMaKoXqnf5ST14AaABAg",
+      "video_id": "ExQ4QFnNSUc",
+      "author": "@retrotoreelhq",
+      "text": "Next kaunsa Honey Singh / Punjabi banger edit chahiye? Comment mein likho aur Subscribe dabao — roz 7:30 PM naye edits! 🔥🎶",
+      "published_at": "2026-12-07T10:33:10Z",
+      "reply_count": 0
+    },
     {
       "id": "UgzqXJ0-kjDLX94IJ754AaABAg",
       "video_id": "mOlqU_dLoiQ",
@@ -360,5 +380,31 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgzXaXdhg_rtRlo8lbl4AaABAg",
+      "author": "@create_ff_with_emotions",
+      "reply": "Thanks for watching create_ff_with_emotions! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
+    },
+    {
+      "comment_id": "Ugzkwmjoa594-EXZovJ4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
+    },
+    {
+      "comment_id": "UgxE55ut559WuqKmA_J4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
+    },
+    {
+      "comment_id": "Ugx4rrrj1Jf1MNHM7gd4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
+    },
+    {
+      "comment_id": "UgzCKsTxZCd65eNvkAN4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thank you MinecraftStyleGaming! 🙏 Yeh song request note kar li hai — Subscribe kar lo taaki drop miss na ho! 🎧🔥"
+    }
+  ]
 }
