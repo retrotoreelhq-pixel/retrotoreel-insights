@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12 00:30:30 IST",
+  "updated_at": "2026-12-12 02:28:04 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 14,
     "views": 20351,
     "likes": 140,
-    "comments": 20,
+    "comments": 22,
     "live_videos": 25,
     "scheduled_videos": 1,
     "pending_queue": 10
@@ -169,9 +169,9 @@
       "url": "https://youtu.be/uTueCTrDXwI",
       "privacy": "public",
       "publish_at": null,
-      "views": 431,
+      "views": 441,
       "likes": 4,
-      "comments": 1
+      "comments": 2
     },
     {
       "video_id": "DI7EO_PYnP4",
@@ -179,7 +179,7 @@
       "url": "https://youtu.be/DI7EO_PYnP4",
       "privacy": "public",
       "publish_at": null,
-      "views": 195,
+      "views": 197,
       "likes": 1,
       "comments": 0
     },
@@ -201,7 +201,7 @@
       "publish_at": null,
       "views": 2062,
       "likes": 20,
-      "comments": 2
+      "comments": 3
     },
     {
       "video_id": "7QSuT1Nt1e8",
@@ -241,7 +241,7 @@
       "author": "@create_ff_with_emotions",
       "text": "What is this nonsense 😂😂",
       "published_at": "2026-12-10T14:21:54Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "Ugzkwmjoa594-EXZovJ4AaABAg",
@@ -249,7 +249,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Casa casa casa",
       "published_at": "2026-12-09T15:33:12Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgxE55ut559WuqKmA_J4AaABAg",
@@ -257,7 +257,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Thar de do❤",
       "published_at": "2026-12-09T15:30:06Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "Ugx4rrrj1Jf1MNHM7gd4AaABAg",
@@ -265,7 +265,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "😂😂😂😂",
       "published_at": "2026-12-09T15:29:41Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzCKsTxZCd65eNvkAN4AaABAg",
@@ -273,7 +273,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Dhoom song",
       "published_at": "2026-12-09T15:29:22Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgxFJCMs-KZdHeILymF4AaABAg",
@@ -380,31 +380,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "UgzXaXdhg_rtRlo8lbl4AaABAg",
-      "author": "@create_ff_with_emotions",
-      "reply": "Thanks for watching create_ff_with_emotions! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
-    },
-    {
-      "comment_id": "Ugzkwmjoa594-EXZovJ4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
-    },
-    {
-      "comment_id": "UgxE55ut559WuqKmA_J4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
-    },
-    {
-      "comment_id": "Ugx4rrrj1Jf1MNHM7gd4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
-    },
-    {
-      "comment_id": "UgzCKsTxZCd65eNvkAN4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thank you MinecraftStyleGaming! 🙏 Yeh song request note kar li hai — Subscribe kar lo taaki drop miss na ho! 🎧🔥"
-    }
-  ]
+  "new_auto_replies": []
 }
