@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:28:31 IST",
+  "updated_at": "2026-12-12 18:36:17 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -149,7 +149,7 @@
       "url": "https://youtu.be/p2Q67O7VMoU",
       "privacy": "public",
       "publish_at": null,
-      "views": 716,
+      "views": 717,
       "likes": 5,
       "comments": 0
     },
@@ -169,7 +169,7 @@
       "url": "https://youtu.be/uTueCTrDXwI",
       "privacy": "public",
       "publish_at": null,
-      "views": 472,
+      "views": 475,
       "likes": 4,
       "comments": 2
     },
@@ -179,7 +179,7 @@
       "url": "https://youtu.be/DI7EO_PYnP4",
       "privacy": "public",
       "publish_at": null,
-      "views": 233,
+      "views": 242,
       "likes": 1,
       "comments": 0
     },
@@ -236,12 +236,20 @@
   ],
   "recent_comments": [
     {
+      "id": "Ugy8DUMcjpbD6KOpo2F4AaABAg",
+      "video_id": "Sq2QH6bDN1I",
+      "author": "@MinecraftStyleGaming",
+      "text": "Shyam baba bhajan",
+      "published_at": "2026-12-12T12:03:32Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgzRK6sNvhCAPm_MdFp4AaABAg",
       "video_id": "Sq2QH6bDN1I",
       "author": "@MinecraftStyleGaming",
       "text": "Jai Shree shyam🎉❤",
       "published_at": "2026-12-12T11:49:42Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzXaXdhg_rtRlo8lbl4AaABAg",
@@ -390,7 +398,7 @@
   ],
   "new_auto_replies": [
     {
-      "comment_id": "UgzRK6sNvhCAPm_MdFp4AaABAg",
+      "comment_id": "Ugy8DUMcjpbD6KOpo2F4AaABAg",
       "author": "@MinecraftStyleGaming",
       "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
     }
