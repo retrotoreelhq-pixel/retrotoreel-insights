@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 16:24:09 IST",
+  "updated_at": "2026-12-12 17:28:31 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -149,7 +149,7 @@
       "url": "https://youtu.be/p2Q67O7VMoU",
       "privacy": "public",
       "publish_at": null,
-      "views": 717,
+      "views": 716,
       "likes": 5,
       "comments": 0
     },
@@ -169,7 +169,7 @@
       "url": "https://youtu.be/uTueCTrDXwI",
       "privacy": "public",
       "publish_at": null,
-      "views": 466,
+      "views": 472,
       "likes": 4,
       "comments": 2
     },
@@ -179,7 +179,7 @@
       "url": "https://youtu.be/DI7EO_PYnP4",
       "privacy": "public",
       "publish_at": null,
-      "views": 236,
+      "views": 233,
       "likes": 1,
       "comments": 0
     },
@@ -199,7 +199,7 @@
       "url": "https://youtu.be/7KJnd7pwfaE",
       "privacy": "public",
       "publish_at": null,
-      "views": 2062,
+      "views": 2063,
       "likes": 20,
       "comments": 3
     },
@@ -235,6 +235,14 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgzRK6sNvhCAPm_MdFp4AaABAg",
+      "video_id": "Sq2QH6bDN1I",
+      "author": "@MinecraftStyleGaming",
+      "text": "Jai Shree shyam🎉❤",
+      "published_at": "2026-12-12T11:49:42Z",
+      "reply_count": 0
+    },
     {
       "id": "UgzXaXdhg_rtRlo8lbl4AaABAg",
       "video_id": "uTueCTrDXwI",
@@ -380,5 +388,11 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgzRK6sNvhCAPm_MdFp4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
+    }
+  ]
 }
