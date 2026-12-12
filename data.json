@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 18:36:17 IST",
+  "updated_at": "2026-12-12 20:25:30 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,7 +7,7 @@
     "views": 20654,
     "likes": 140,
     "comments": 22,
-    "live_videos": 27,
+    "live_videos": 28,
     "scheduled_videos": 1,
     "pending_queue": 6
   },
@@ -159,7 +159,7 @@
       "url": "https://youtu.be/sxtf1S71pDw",
       "privacy": "public",
       "publish_at": null,
-      "views": 306,
+      "views": 307,
       "likes": 3,
       "comments": 0
     },
@@ -241,7 +241,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Shyam baba bhajan",
       "published_at": "2026-12-12T12:03:32Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzRK6sNvhCAPm_MdFp4AaABAg",
@@ -396,11 +396,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "Ugy8DUMcjpbD6KOpo2F4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks for watching MinecraftStyleGaming! 🎧 Subscribe karke comment mein apna favourite song zaroor batana! 🔥"
-    }
-  ]
+  "new_auto_replies": []
 }
