@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:59:05 IST",
+  "updated_at": "2026-12-14 20:16:49 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,7 +7,7 @@
     "views": 22564,
     "likes": 159,
     "comments": 22,
-    "live_videos": 31,
+    "live_videos": 32,
     "scheduled_videos": 7,
     "pending_queue": 23
   },
@@ -189,7 +189,7 @@
       "url": "https://youtu.be/ExQ4QFnNSUc",
       "privacy": "public",
       "publish_at": null,
-      "views": 2724,
+      "views": 2725,
       "likes": 55,
       "comments": 5
     },
@@ -295,6 +295,14 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgxzdWf0QtPUPwZjsNJ4AaABAg",
+      "video_id": "UrisBfc0rJY",
+      "author": "@MinecraftStyleGaming",
+      "text": "Jai shree ram❤",
+      "published_at": "2026-12-14T13:12:46Z",
+      "reply_count": 0
+    },
     {
       "id": "UgzFn9VGDezRs0ea92x4AaABAg",
       "video_id": "mOlqU_dLoiQ",
@@ -486,15 +494,13 @@
       "text": "Old is gold",
       "published_at": "2026-11-29T13:41:30Z",
       "reply_count": 1
-    },
-    {
-      "id": "UgxI6k_yncO5gtn7cDh4AaABAg",
-      "video_id": "MZttMQmMmQA",
-      "author": "@MinecraftStyleGaming",
-      "text": "Yo yo honey Singh cassa song",
-      "published_at": "2026-11-29T13:41:12Z",
-      "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgxzdWf0QtPUPwZjsNJ4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Har Har Mahadev dost! 🕉️🙌"
+    }
+  ]
 }
