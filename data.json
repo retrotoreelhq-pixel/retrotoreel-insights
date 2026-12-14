@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:16:49 IST",
+  "updated_at": "2026-12-14 21:57:44 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -99,7 +99,7 @@
       "url": "https://youtu.be/GJLJY7R-7Qs",
       "privacy": "public",
       "publish_at": null,
-      "views": 1256,
+      "views": 1257,
       "likes": 12,
       "comments": 1
     },
@@ -169,7 +169,7 @@
       "url": "https://youtu.be/uTueCTrDXwI",
       "privacy": "public",
       "publish_at": null,
-      "views": 488,
+      "views": 489,
       "likes": 5,
       "comments": 2
     },
@@ -301,7 +301,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Jai shree ram❤",
       "published_at": "2026-12-14T13:12:46Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzFn9VGDezRs0ea92x4AaABAg",
@@ -496,11 +496,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "UgxzdWf0QtPUPwZjsNJ4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Har Har Mahadev dost! 🕉️🙌"
-    }
-  ]
+  "new_auto_replies": []
 }
