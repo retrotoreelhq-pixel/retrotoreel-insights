@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 18:48:38 IST",
+  "updated_at": "2026-12-15 20:57:37 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,7 +7,7 @@
     "views": 23476,
     "likes": 159,
     "comments": 22,
-    "live_videos": 34,
+    "live_videos": 35,
     "scheduled_videos": 7,
     "pending_queue": 17
   },
@@ -301,7 +301,7 @@
       "author": "@rajusethi4223",
       "text": "Brownie please",
       "published_at": "2026-12-15T12:09:08Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgxzdWf0QtPUPwZjsNJ4AaABAg",
@@ -496,11 +496,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "Ugy5PfdY5O0ncOm03Nx4AaABAg",
-      "author": "@rajusethi4223",
-      "reply": "Done rajusethi4223! Badhiya choice hai, upcoming drops mein dekho 🎶"
-    }
-  ]
+  "new_auto_replies": []
 }
