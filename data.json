@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:58:54 IST",
+  "updated_at": "2026-12-15 18:48:38 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -296,6 +296,14 @@
   ],
   "recent_comments": [
     {
+      "id": "Ugy5PfdY5O0ncOm03Nx4AaABAg",
+      "video_id": "Q9th7Xgii1M",
+      "author": "@rajusethi4223",
+      "text": "Brownie please",
+      "published_at": "2026-12-15T12:09:08Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgxzdWf0QtPUPwZjsNJ4AaABAg",
       "video_id": "UrisBfc0rJY",
       "author": "@MinecraftStyleGaming",
@@ -486,15 +494,13 @@
       "text": "Good",
       "published_at": "2026-11-29T15:34:58Z",
       "reply_count": 1
-    },
-    {
-      "id": "UgzgGB_VJS9wjGGES8V4AaABAg",
-      "video_id": "wR7gcd2YjOs",
-      "author": "@MinecraftStyleGaming",
-      "text": "Old is gold",
-      "published_at": "2026-11-29T13:41:30Z",
-      "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "Ugy5PfdY5O0ncOm03Nx4AaABAg",
+      "author": "@rajusethi4223",
+      "reply": "Done rajusethi4223! Badhiya choice hai, upcoming drops mein dekho 🎶"
+    }
+  ]
 }
