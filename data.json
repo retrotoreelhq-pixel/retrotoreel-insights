@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 19:12:36 IST",
+  "updated_at": "2026-12-18 20:07:15 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,7 +7,7 @@
     "views": 30230,
     "likes": 159,
     "comments": 22,
-    "live_videos": 46,
+    "live_videos": 47,
     "scheduled_videos": 0,
     "pending_queue": 31
   },
@@ -226,6 +226,14 @@
   ],
   "recent_comments": [
     {
+      "id": "UgwbPxypj_fkbtWblZt4AaABAg",
+      "video_id": "U77A6yonRVE",
+      "author": "@Mr-avi-po087",
+      "text": "Aap kaha se ho big brother?",
+      "published_at": "2026-12-18T14:31:48Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgzkllJK5HHDVkw4mV14AaABAg",
       "video_id": "8Uugd93GyRU",
       "author": "@Sharma1985-g9o",
@@ -416,15 +424,13 @@
       "text": "Casa casa",
       "published_at": "2026-12-05T08:39:17Z",
       "reply_count": 1
-    },
-    {
-      "id": "UgzAPAMTAdMZB5e9OQZ4AaABAg",
-      "video_id": "vJIgyE1SCVk",
-      "author": "@SandeepOjha-n9c",
-      "text": "good song for kids",
-      "published_at": "2026-12-04T14:35:01Z",
-      "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgwbPxypj_fkbtWblZt4AaABAg",
+      "author": "@Mr-avi-po087",
+      "reply": "Thank you Mr-avi-po087! Next kaunsa track sunna chahoge? 👀🎶"
+    }
+  ]
 }
