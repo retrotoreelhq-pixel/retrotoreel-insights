@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22 01:05:33 IST",
+  "updated_at": "2026-12-22 01:58:30 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 22,
-    "views": 33244,
+    "views": 32750,
     "likes": 158,
-    "comments": 28,
+    "comments": 31,
     "live_videos": 52,
     "scheduled_videos": 0,
     "pending_queue": 17
@@ -161,7 +161,7 @@
       "publish_at": null,
       "views": 309,
       "likes": 4,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "uTueCTrDXwI",
@@ -181,7 +181,7 @@
       "publish_at": null,
       "views": 280,
       "likes": 2,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "ExQ4QFnNSUc",
@@ -221,10 +221,34 @@
       "publish_at": null,
       "views": 733,
       "likes": 11,
-      "comments": 0
+      "comments": 1
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgzW2Ht7Wc6CO_MPWuZ4AaABAg",
+      "video_id": "88tLXZHirBc",
+      "author": "@retrotoreelhq",
+      "text": "Is gaane ko kiske saath share karoge? 👀❤️",
+      "published_at": "2026-12-21T19:35:33Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgyNBE41rNDYnHluz2F4AaABAg",
+      "video_id": "DI7EO_PYnP4",
+      "author": "@retrotoreelhq",
+      "text": "Is gaane ko kiske saath share karoge? 👀❤️",
+      "published_at": "2026-12-21T19:35:32Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgyilCdToWo-hb-Qg5V4AaABAg",
+      "video_id": "sxtf1S71pDw",
+      "author": "@retrotoreelhq",
+      "text": "Next kaunse song par 2D story chahiye? Comment mein batao! 🎬🔥",
+      "published_at": "2026-12-21T19:35:32Z",
+      "reply_count": 0
+    },
     {
       "id": "UgxFHBs9zQy5oN5y7cZ4AaABAg",
       "video_id": "p2Q67O7VMoU",
@@ -400,30 +424,6 @@
       "text": "Thar de do❤",
       "published_at": "2026-12-09T15:30:06Z",
       "reply_count": 1
-    },
-    {
-      "id": "Ugx4rrrj1Jf1MNHM7gd4AaABAg",
-      "video_id": "ItfpmqwFnK0",
-      "author": "@MinecraftStyleGaming",
-      "text": "😂😂😂😂",
-      "published_at": "2026-12-09T15:29:41Z",
-      "reply_count": 1
-    },
-    {
-      "id": "UgzCKsTxZCd65eNvkAN4AaABAg",
-      "video_id": "7KJnd7pwfaE",
-      "author": "@MinecraftStyleGaming",
-      "text": "Dhoom song",
-      "published_at": "2026-12-09T15:29:22Z",
-      "reply_count": 1
-    },
-    {
-      "id": "UgxFJCMs-KZdHeILymF4AaABAg",
-      "video_id": "mOlqU_dLoiQ",
-      "author": "@retrotoreelhq",
-      "text": "😂 Kaisa laga ye remix? Subscribe dabao aur batao next kis viral audio pe banayein! 🔥👇",
-      "published_at": "2026-12-07T10:33:14Z",
-      "reply_count": 0
     }
   ],
   "new_auto_replies": []
