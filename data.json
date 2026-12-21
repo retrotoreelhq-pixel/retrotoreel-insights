@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22 00:02:20 IST",
+  "updated_at": "2026-12-22 01:05:33 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 22,
     "views": 33244,
     "likes": 158,
-    "comments": 25,
+    "comments": 28,
     "live_videos": 52,
     "scheduled_videos": 0,
     "pending_queue": 17
@@ -131,7 +131,7 @@
       "publish_at": null,
       "views": 229,
       "likes": 2,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "f99GMnm4vRc",
@@ -141,7 +141,7 @@
       "publish_at": null,
       "views": 285,
       "likes": 4,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "p2Q67O7VMoU",
@@ -151,7 +151,7 @@
       "publish_at": null,
       "views": 719,
       "likes": 6,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "sxtf1S71pDw",
@@ -225,6 +225,30 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgxFHBs9zQy5oN5y7cZ4AaABAg",
+      "video_id": "p2Q67O7VMoU",
+      "author": "@retrotoreelhq",
+      "text": "Next kaunse song par 2D story chahiye? Comment mein batao! 🎬🔥",
+      "published_at": "2026-12-21T18:32:20Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgweVtzyUnYTaSmyWuV4AaABAg",
+      "video_id": "f99GMnm4vRc",
+      "author": "@retrotoreelhq",
+      "text": "Is gaane ko kiske saath share karoge? 👀❤️",
+      "published_at": "2026-12-21T18:32:19Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxvcO9sIdOnnMy7ked4AaABAg",
+      "video_id": "jOLcYBRipUg",
+      "author": "@retrotoreelhq",
+      "text": "Yeh line sunke sabse pehle kiski yaad aayi? ❤️👇",
+      "published_at": "2026-12-21T18:32:19Z",
+      "reply_count": 0
+    },
     {
       "id": "UgwTGC0adg2b693NQwl4AaABAg",
       "video_id": "I3dNICTahNk",
@@ -399,30 +423,6 @@
       "author": "@retrotoreelhq",
       "text": "😂 Kaisa laga ye remix? Subscribe dabao aur batao next kis viral audio pe banayein! 🔥👇",
       "published_at": "2026-12-07T10:33:14Z",
-      "reply_count": 0
-    },
-    {
-      "id": "UgxSjeRrgfqIvZgLv7d4AaABAg",
-      "video_id": "GICEehE06Uk",
-      "author": "@retrotoreelhq",
-      "text": "AP Dhillon fans ❤️ Subscribe karke batao next kaunsa track chahiye? 🎧🔥",
-      "published_at": "2026-12-07T10:33:13Z",
-      "reply_count": 0
-    },
-    {
-      "id": "Ugy_5W_6g4Tk_9FI6pR4AaABAg",
-      "video_id": "GJLJY7R-7Qs",
-      "author": "@retrotoreelhq",
-      "text": "Late night vibe pasand aayi? Subscribe @retrotoreelhq aur apna favourite indie song comment karo 🌙✨",
-      "published_at": "2026-12-07T10:33:12Z",
-      "reply_count": 0
-    },
-    {
-      "id": "UgxQ2Hw7d4LN9J3BXWR4AaABAg",
-      "video_id": "7KJnd7pwfaE",
-      "author": "@retrotoreelhq",
-      "text": "Agar ye lyric edit pasand aaya to Subscribe kar lo ❤️ Next kaunsa song banayein? Comment below 👇⚡",
-      "published_at": "2026-12-07T10:33:11Z",
       "reply_count": 0
     }
   ],
