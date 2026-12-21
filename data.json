@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21 23:34:18 IST",
+  "updated_at": "2026-12-22 00:02:20 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 22,
     "views": 33244,
     "likes": 158,
-    "comments": 22,
+    "comments": 25,
     "live_videos": 52,
     "scheduled_videos": 0,
     "pending_queue": 17
@@ -71,7 +71,7 @@
       "publish_at": null,
       "views": 505,
       "likes": 4,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "vJIgyE1SCVk",
@@ -91,7 +91,7 @@
       "publish_at": null,
       "views": 311,
       "likes": 3,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "GJLJY7R-7Qs",
@@ -111,7 +111,7 @@
       "publish_at": null,
       "views": 462,
       "likes": 7,
-      "comments": 0
+      "comments": 1
     },
     {
       "video_id": "GICEehE06Uk",
@@ -225,6 +225,30 @@
     }
   ],
   "recent_comments": [
+    {
+      "id": "UgwTGC0adg2b693NQwl4AaABAg",
+      "video_id": "I3dNICTahNk",
+      "author": "@retrotoreelhq",
+      "text": "Next kaunse song par 2D story chahiye? Comment mein batao! 🎬🔥",
+      "published_at": "2026-12-21T18:04:18Z",
+      "reply_count": 0
+    },
+    {
+      "id": "Ugx7wYZKy6IlhY5PYeJ4AaABAg",
+      "video_id": "-t6v_271XIw",
+      "author": "@retrotoreelhq",
+      "text": "Is gaane ko kiske saath share karoge? 👀❤️",
+      "published_at": "2026-12-21T18:04:17Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgzFtOiUTIM5yLRqVKh4AaABAg",
+      "video_id": "uhdbJz2M0KA",
+      "author": "@retrotoreelhq",
+      "text": "Next kaunse song par 2D story chahiye? Comment mein batao! 🎬🔥",
+      "published_at": "2026-12-21T18:04:17Z",
+      "reply_count": 0
+    },
     {
       "id": "UgwbPxypj_fkbtWblZt4AaABAg",
       "video_id": "U77A6yonRVE",
@@ -400,30 +424,6 @@
       "text": "Agar ye lyric edit pasand aaya to Subscribe kar lo ❤️ Next kaunsa song banayein? Comment below 👇⚡",
       "published_at": "2026-12-07T10:33:11Z",
       "reply_count": 0
-    },
-    {
-      "id": "Ugx3XXOMaKoXqnf5ST14AaABAg",
-      "video_id": "ExQ4QFnNSUc",
-      "author": "@retrotoreelhq",
-      "text": "Next kaunsa Honey Singh / Punjabi banger edit chahiye? Comment mein likho aur Subscribe dabao — roz 7:30 PM naye edits! 🔥🎶",
-      "published_at": "2026-12-07T10:33:10Z",
-      "reply_count": 0
-    },
-    {
-      "id": "UgzqXJ0-kjDLX94IJ754AaABAg",
-      "video_id": "mOlqU_dLoiQ",
-      "author": "@MinecraftStyleGaming",
-      "text": "😂😂😂😂😂",
-      "published_at": "2026-12-06T14:28:51Z",
-      "reply_count": 1
-    },
-    {
-      "id": "UgwqSEjqgEvv12rbSHF4AaABAg",
-      "video_id": "7QSuT1Nt1e8",
-      "author": "@MinecraftStyleGaming",
-      "text": "Casa casa",
-      "published_at": "2026-12-05T08:39:17Z",
-      "reply_count": 1
     }
   ],
   "new_auto_replies": []
