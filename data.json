@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:06:28 IST",
+  "updated_at": "2026-12-26 11:00:16 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -401,7 +401,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "Panchayat 😅",
       "published_at": "2026-12-26T03:58:39Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgxQfdJGob4ZA_Z81bh4AaABAg",
@@ -409,7 +409,7 @@
       "author": "@MinecraftStyleGaming",
       "text": "😂😂",
       "published_at": "2026-12-26T03:54:23Z",
-      "reply_count": 0
+      "reply_count": 1
     },
     {
       "id": "UgzW2Ht7Wc6CO_MPWuZ4AaABAg",
@@ -596,16 +596,5 @@
       "reply_count": 1
     }
   ],
-  "new_auto_replies": [
-    {
-      "comment_id": "UgyHTctBcOYS-9bzZFh4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Thanks dost! Apna favourite song zaroor batana comment mein 🎵"
-    },
-    {
-      "comment_id": "UgxQfdJGob4ZA_Z81bh4AaABAg",
-      "author": "@MinecraftStyleGaming",
-      "reply": "Big love dost! ❤️🔥"
-    }
-  ]
+  "new_auto_replies": []
 }
