@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:03:26 IST",
+  "updated_at": "2026-12-26 10:06:28 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,7 +7,7 @@
     "views": 44068,
     "likes": 158,
     "comments": 31,
-    "live_videos": 64,
+    "live_videos": 65,
     "scheduled_videos": 17,
     "pending_queue": 0
   },
@@ -396,6 +396,22 @@
   ],
   "recent_comments": [
     {
+      "id": "UgyHTctBcOYS-9bzZFh4AaABAg",
+      "video_id": "GiOFljxcVUw",
+      "author": "@MinecraftStyleGaming",
+      "text": "Panchayat 😅",
+      "published_at": "2026-12-26T03:58:39Z",
+      "reply_count": 0
+    },
+    {
+      "id": "UgxQfdJGob4ZA_Z81bh4AaABAg",
+      "video_id": "KrHiDEaKIKg",
+      "author": "@MinecraftStyleGaming",
+      "text": "😂😂",
+      "published_at": "2026-12-26T03:54:23Z",
+      "reply_count": 0
+    },
+    {
       "id": "UgzW2Ht7Wc6CO_MPWuZ4AaABAg",
       "video_id": "88tLXZHirBc",
       "author": "@retrotoreelhq",
@@ -578,23 +594,18 @@
       "text": "What is this nonsense 😂😂",
       "published_at": "2026-12-10T14:21:54Z",
       "reply_count": 1
-    },
-    {
-      "id": "Ugzkwmjoa594-EXZovJ4AaABAg",
-      "video_id": "UoJgo12iANg",
-      "author": "@MinecraftStyleGaming",
-      "text": "Casa casa casa",
-      "published_at": "2026-12-09T15:33:12Z",
-      "reply_count": 1
-    },
-    {
-      "id": "UgxE55ut559WuqKmA_J4AaABAg",
-      "video_id": "qpUZzg19eX8",
-      "author": "@MinecraftStyleGaming",
-      "text": "Thar de do❤",
-      "published_at": "2026-12-09T15:30:06Z",
-      "reply_count": 1
     }
   ],
-  "new_auto_replies": []
+  "new_auto_replies": [
+    {
+      "comment_id": "UgyHTctBcOYS-9bzZFh4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Thanks dost! Apna favourite song zaroor batana comment mein 🎵"
+    },
+    {
+      "comment_id": "UgxQfdJGob4ZA_Z81bh4AaABAg",
+      "author": "@MinecraftStyleGaming",
+      "reply": "Big love dost! ❤️🔥"
+    }
+  ]
 }
