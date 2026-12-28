@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 19:24:15 IST",
+  "updated_at": "2026-12-28 20:14:43 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
@@ -7,8 +7,8 @@
     "views": 49629,
     "likes": 165,
     "comments": 34,
-    "live_videos": 72,
-    "scheduled_videos": 14,
+    "live_videos": 73,
+    "scheduled_videos": 13,
     "pending_queue": 0
   },
   "meta": {
@@ -229,7 +229,7 @@
       "url": "https://youtu.be/uF7DNY8apjs",
       "privacy": "public",
       "publish_at": null,
-      "views": 172,
+      "views": 174,
       "likes": 2,
       "comments": 1
     },
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/cjIbUiA-xas",
       "privacy": "public",
       "publish_at": null,
-      "views": 660,
+      "views": 684,
       "likes": 2,
       "comments": 1
     },
@@ -249,7 +249,7 @@
       "url": "https://youtu.be/K_OpH0_6kRg",
       "privacy": "public",
       "publish_at": null,
-      "views": 201,
+      "views": 252,
       "likes": 3,
       "comments": 1
     },
@@ -257,9 +257,9 @@
       "video_id": "c12dnbY4qoE",
       "title": "Tera Hone Laga Hoon ❤️✨ | Golden Hour Love Story #shorts",
       "url": "https://youtu.be/c12dnbY4qoE",
-      "privacy": "private",
-      "publish_at": "2026-12-28T14:00:00Z",
-      "views": 0,
+      "privacy": "public",
+      "publish_at": null,
+      "views": 4,
       "likes": 0,
       "comments": 0
     },
