@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28 22:09:55 IST",
+  "updated_at": "2026-12-28 23:07:00 IST",
   "channel": {
     "name": "RetroToReel",
     "handle": "@retrotoreelhq",
     "subscribers": 23,
-    "views": 50399,
+    "views": 49629,
     "likes": 167,
     "comments": 35,
-    "live_videos": 73,
+    "live_videos": 72,
     "scheduled_videos": 13,
     "pending_queue": 0
   },
@@ -229,7 +229,7 @@
       "url": "https://youtu.be/uF7DNY8apjs",
       "privacy": "public",
       "publish_at": null,
-      "views": 182,
+      "views": 183,
       "likes": 2,
       "comments": 1
     },
@@ -239,7 +239,7 @@
       "url": "https://youtu.be/cjIbUiA-xas",
       "privacy": "public",
       "publish_at": null,
-      "views": 692,
+      "views": 695,
       "likes": 2,
       "comments": 1
     },
@@ -249,7 +249,7 @@
       "url": "https://youtu.be/K_OpH0_6kRg",
       "privacy": "public",
       "publish_at": null,
-      "views": 313,
+      "views": 335,
       "likes": 0,
       "comments": 1
     },
@@ -259,7 +259,7 @@
       "url": "https://youtu.be/c12dnbY4qoE",
       "privacy": "public",
       "publish_at": null,
-      "views": 514,
+      "views": 608,
       "likes": 5,
       "comments": 1
     },
